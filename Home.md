@@ -13,6 +13,6 @@ You have three main options:
 
 1. Re-open the issue assigned to the corresponding tool/resource (you will find a link to the original issue in the "See also..." section in the main page of the tool/resource)
 2. Raise a new issue describing your bug report/suggestion
-3. Clone the repo, modify the corresponding page or create a new one and generate a pull request
+3. Clone the repo, modify the corresponding page or create a new one (additionally, you can even generate a pull request with the specific content to be added to the data base)
 
 
